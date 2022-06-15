@@ -1,4 +1,4 @@
-# Nuclear Models
+# Available Nuclear Models
 
 Currently, only two nuclear models are implemented:
 1. [QESpectral](#qe-spectral)
