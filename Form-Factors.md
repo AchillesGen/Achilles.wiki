@@ -7,7 +7,7 @@ The form factors used within the Achilles generator can be separated into 3 cate
 
 The simplest vector form factor is the dipole form factor defined by:
 
-<img src="https://render.githubusercontent.com/render/math?math=G_{ep}(Q^2) = 1/(1+Q^2/\Lambda^2)^2">
+$ G_{ep}(Q^2) = 1/(1+Q^2/\Lambda^2)^2 $
 
 ## Axial Form Factors
 
