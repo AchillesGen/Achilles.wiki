@@ -26,26 +26,3 @@ Currently support for different units is limited.
 Flux is integrated (`m_flux_integral`) and interpolated (`interp`) to build a probability distribution function which will be used as a weight (`Spectrum::GenerateWeight`) for efficient sampling.
 
 
-# Particles
-Particles are specified by the `Particle` class in Particle.cc, which is interfaced with Python 3 in ParticleModule.cc. The Particle class have the following functions
-
-`SetFormationZone(p1,p2)`: Sets formation zone after interaction (see e.g. L. D. Landau and I. Pomeranchuk, Dokl. Akad. Nauk
-Ser. Fiz. 92, 735 (1953))
-
-`Propagate(time)`: Propagates a particle in time by velocity*`time`
-
-`BackPropagate(time)`: Propagates a particle back in time by -velocity*`time`
-
-`SpacePropagate(distance)`: Propagates a particle by `distance`
-
-`Rotate(rot_mat)`: Rotates particle momentum by 3x3 rotation matrix `rot_mat`
-
-`ToString()`: Exports particle to string
-
-
-
-
-
-
-
-
